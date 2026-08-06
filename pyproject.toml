@@ -1,0 +1,14 @@
+[project]
+name = "comfyui-llamaomni"
+description = "llama.cpp / llama-server nodes for ComfyUI: text, vision and audio through the OpenAI-compatible endpoint."
+version = "1.0.0"
+license = { file = "LICENSE" }
+dependencies = ["numpy", "pillow"]
+
+[project.urls]
+Repository = "https://github.com/ckinpdx/ComfyUI-LlamaOmni"
+
+[tool.comfy]
+PublisherId = "ckinpdx"
+DisplayName = "ComfyUI-LlamaOmni"
+Icon = ""
